@@ -7,6 +7,20 @@ Add a new block at the TOP of the "posts" section below.
 Each post starts with a line: === YYYY-MM-DD | Title
 Everything until the next "===" line is the post body (markdown + LaTeX).
 -->
+=== 2026-11-28 | Out competed
+
+Despite having been to this gym called Absolute Recomp multiple times, the scale and quality of machines never ceases to amaze me. How can other countries compete with the United States in sports when such an emphasis is placed on even commercial gyms? Don’t get me started on the training facilities in high schools, colleges and the support systems in place for students. It’s impossible to out compete the US in sports. Academics on the other hand…
+
+=== 2026-11-27 | Mole chino
+
+It would be quite interesting to make a fusion mole negro with Chinese ingredients. We could replace the burnt chili pepper seeds with burnt Sichuan peppercorns, that’d be a mala mole. Instead of the Mexican chili peppers you could use the giant green Hunan peppers; roasted plantain could be replaced with roasted durian? The nuts and seeds can probably mostly be kept the same, the final swap would be whether to take out the chocolate for something like black sesame, red bean paste or hawthorn. Maybe I’ll try make this sometime… with tortillas from rice like a rice paper spring roll?
+
+=== 2026-11-26 | Another banger
+
+Nothing brings a smile quicker to my face than seeing a beautiful gym when least expected- the number of times this has happened I can count on two hands: Cotonou, Benin; Vienna, Austria; Harbin, China; Nairobi, Kenya; maybe a couple others but it happened again today in Oaxaca, Mexico. 
+
+There’s actually a surprisingly large number of gyms here- perchance we ended up at Black Gymnasio today, meeting the owner who excitedly told me he has a few locations in Oaxaca, one of which has Panatta equipment! The gym itself was huge, a genuine space for bodybuilding. I had extremely low expectations, especially given that there were no decent gyms in Mexico City (trust me, I searched long and hard)!
+
 === 2026-11-25 | Seven moles
 
 For somewhere that is so universally acclaimed to be the food capital of Mexico, Oaxaca is a little underwhelming. It’s a fairly small but charming city with a distinct character, but I feel like Mexico City actually has a wider range of food options and cuisines. It could however be famous due to being the birthplace of the seven moles, one of which we learnt to make today- the mole negro.
