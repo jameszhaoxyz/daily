@@ -7,6 +7,20 @@ Add a new block at the TOP of the "posts" section below.
 Each post starts with a line: === YYYY-MM-DD | Title
 Everything until the next "===" line is the post body (markdown + LaTeX).
 -->
+=== 2026-11-30 | For science
+
+It’s been over 10 years since I was last in a laboratory setting. This evening I participated in an exercise physiology study for elite powerlifters and bodybuilders, the professor and his PhD students were trying to understand the correlation between muscle mass and heart/cardiovascular health. Interestingly so far they have found a negative correlation between the two for men but positive correlation for women.
+
+They said my VO2 Max was second highest in the study so far, but this is considering a population of people who mostly only strength train and rarely do cardio, nothing to write home about. 
+
+My main takeaway was instead the premises on which the study was done: it was a makeshift setup with a bike inside a tube where you lie on your back and a vacuum cleaner was used to suck the air inside so you are on the bike seat as you pedal. The room and building was grey and dreary. Considering this is the best university in HK, it just shows how underfunded science (especially exercise science) is on this side of the world.
+
+=== 2026-11-29 | One whole month
+
+A lot can change in a month, the time I’ve been away from Hong Kong this time. My weight went down to 75kg during weigh-ins- I’m going to hazard a guess and say I’m around 84 now (ate too many tacos). I ran over 100km last two months, this month only 35km, although I did do a few Hyrox classes. My mainstay, powerlifting training, has probably regressed given a few aches and niggles I picked up over the last few weeks. My body feels a little battered from the travel, in need of some routine and clean eating.
+
+Would I change a thing? No! I got to compete in a new city, I got to experience the gastronomic capital of Mexico, somewhere Kellie and I have always wanted to go. Ate at some cool restaurants in New York, caught up with some old friends. It’s all worth it, especially as the cross Pacific timezone hops get harder and harder as I get older!
+
 === 2026-11-28 | Out competed
 
 Despite having been to this gym called Absolute Recomp multiple times, the scale and quality of machines never ceases to amaze me. How can other countries compete with the United States in sports when such an emphasis is placed on even commercial gyms? Don’t get me started on the training facilities in high schools, colleges and the support systems in place for students. It’s impossible to out compete the US in sports. Academics on the other hand…
