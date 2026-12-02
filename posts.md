@@ -7,6 +7,16 @@ Add a new block at the TOP of the "posts" section below.
 Each post starts with a line: === YYYY-MM-DD | Title
 Everything until the next "===" line is the post body (markdown + LaTeX).
 -->
+=== 2026-12-02 | IPPT
+
+Singapore servicemen have to do a test every year on max pushups in 1 min, max sit-ups in 1 min and a 2.4km run, with scores based on age. You get extra money for certain scores- a score of 85 gives you the max bonus of $500, with the score scaling by age. Interestingly I would’ve guessed that I would easily cleared the highest bonus, but it seems I might just scrape by the top bonus with my best run. Running is quite important in the breakdown it seems, will try it out in January.
+
+Quite an interesting concept to keep people fit for national service every year, money is always a great incentive. Maybe countries should just do this as a national health benefit and give a tax benefit, could vastly reduce health problems if done correctly.
+
+=== 2026-12-01 | Throwaway comments
+
+I’m still thinking about a throwaway comment the professor (David Montero) conducting yesterday’s study made. He casually mentioned his previous work and how 5-6 hours daily of low intensity cardiovascular exercise was optimal for improving heart health and VO2 max rather than high intensity training. Feel like it’ll be hard to do this without being a full time athlete but it’s something to think about especially with prioritisation in life!
+
 === 2026-11-30 | For science
 
 It’s been over 10 years since I was last in a laboratory setting. This evening I participated in an exercise physiology study for elite powerlifters and bodybuilders, the professor and his PhD students were trying to understand the correlation between muscle mass and heart/cardiovascular health. Interestingly so far they have found a negative correlation between the two for men but positive correlation for women.
