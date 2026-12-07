@@ -7,6 +7,34 @@ Add a new block at the TOP of the "posts" section below.
 Each post starts with a line: === YYYY-MM-DD | Title
 Everything until the next "===" line is the post body (markdown + LaTeX).
 -->
+=== 2026-12-06 | T+1
+
+Body is feeling surprisingly decent after doing solo Hyrox yesterday, and naturally I have a few thoughts…
+
+Running is by far the most important component- my time was 1 hr 30 and if I want to shave significant time off it’ll be from my comparatively sluggish 6 min/km pace.
+
+It’s basically a massive party, with a DJ and MC, I can see why people listen to music when they train.
+
+It’ll take too much commitment to do really well here so I think I’ll just stick to a once-a-year cadence and try and work on my running on top of powerlifting.
+
+Overall, it wasn’t as bad as I thought it would be. I started cramping on the second last station, the lunges, but managed to run off the stitch and the cramping before starting wall balls- which means around 90 minutes of strenuous exercise is when I start needing sustenance or salts at least.  
+
+=== 2026-12-05 | Hainan chicken
+
+Interestingly it’s not called Hainan chicken in Hainan, it’s actually Wenchang chicken. I’ve finally been able to come to the birthplace of my favourite chicken dish, and to be honest it’s a little disappointing. The version they make in Singapore/Thailand is actually juicier, the chicken is more tender, and it’s usually boneless. As they say, never meet your heroes.
+
+It’s also a little odd that there’s a lot of Russian text everywhere for translation. Maybe Hainan is the Russian equivalent of Americans going to Cancun… they are both fairly similar in vibe. One day is more than enough here, we’re pushing the boat out with a whole weekend!
+
+=== 2026-12-04 | A sport for the masses 
+
+Currently on the plane to Sanya to do a solo Hyrox, see what the hype is about. It does seem like the perfect mass sport though: easy enough to train for without specialized equipment or rules; large running component; standardised so relatively easy to host around the world; vastly accessible to all age groups; can do doubles and group; a strength component; most fit people could complete one with no training (will test this thesis tomorrow)…
+
+Don’t think it can reach the Olympics but I think it’s a fun occasional sidequest to travel for. Let’s see my time with no training and see if I feel like improving it alongside my powerlifting training!
+
+=== 2026-12-03 | Feminisation of the US
+
+Listened to a podcast with Helen Andrews today (a woman!) who published an essay on feminisation of society and culture in the US. It sounds pretty logical- as women take on majorities or increased representation in certain parts of society, such as white collar jobs, especially if not all through merit but through gender equality laws, you can use generalisations of females such as conflict style and processes in determining why certain things have happened the way they have, especially in 2020. Some food for thought today as we worry about dormant BTC wallets get hacked by AI for the umpteenth time this year…
+
 === 2026-12-02 | IPPT
 
 Singapore servicemen have to do a test every year on max pushups in 1 min, max sit-ups in 1 min and a 2.4km run, with scores based on age. You get extra money for certain scores- a score of 85 gives you the max bonus of $500, with the score scaling by age. Interestingly I would’ve guessed that I would easily cleared the highest bonus, but it seems I might just scrape by the top bonus with my best run. Running is quite important in the breakdown it seems, will try it out in January.
