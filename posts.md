@@ -7,6 +7,22 @@ Add a new block at the TOP of the "posts" section below.
 Each post starts with a line: === YYYY-MM-DD | Title
 Everything until the next "===" line is the post body (markdown + LaTeX).
 -->
+=== 2026-12-09 | WFH
+
+Work from home is a relatively new policy to me, I’ve never had a role where it was possible. Quarry Bay is absolutely dead on a Friday, so given that it is mainly an office hub, it seems that most people are working from home on Fridays. Call me old school but I just think much more work gets done in an office, where you can easily talk to colleagues and others, PLUS your setup is optimised, so it seems odd to me that people would choose to regularly work from home, unless it was to do with family or health. I assume it’s one of the last by-products of the woke post-Covid era where the world swung hard the other way… any guesses how long the remnants of this policy sticks around? 
+
+=== 2026-12-08 | It’s all over
+
+It’s been a weird market for crypto these couple of years. Last year’s high didn’t really feel like the top of past cycles, it just came and went silently. Then we had a long sideways chop at the lows when everything AI was up only, probably because liquidity got absolutely drained from crypto to the hottest thing. When everyone started getting cooked in AI, crypto started waking up again, even though financial conditions were tightening, and it looked like we were weirdly back in a bull market. And this past week we got the quantum/cryptography scare and we are firmly back in the dumpers.
+
+It seems improbable that it would be worth it to hack Satoshi’s old wallets, especially as they are all spread out individually in separate 50 BTC wallets. The most likely issues that send us straight to shadowlands are some old non-Satoshi wallet gets hacked, Strategy getting margin called on all their funky capital or the Fed hikes us into oblivion. I’m still fairly bullish on crypto as an asset class, but it seems likely that the shitcoin era is gone. Need to pick your winners carefully now.
+
+=== 2026-12-07 | Accountability
+
+Two days after Hyrox my body is still a little tender, but nothing like DOMs after skipping gym for 2 weeks, not that I’ve done that in recent memory. Guess it means my body is sufficiently conditioned for this distance, although I was surprised that my HRV was very low on Saturday night, typical of what I see after a powerlifting meet- despite not feeling like it was particularly strenuous, especially as I didn’t push myself 100%. 
+
+I had another reminder of accountability today and how important it is. Powerlifting wise, I have my program from my coach, but running wise I currently just go on vibes. I thought about going for an ultra short jog today to feel out the body, but ended up running with Kellie at a better pace than previously imagined and my body was feeling pretty good getting some movement in. I still want to prioritise powerlifting, so not going to get specific programming, but it’s another reminder on different forms of accountability that are important!
+
 === 2026-12-06 | T+1
 
 Body is feeling surprisingly decent after doing solo Hyrox yesterday, and naturally I have a few thoughts…
