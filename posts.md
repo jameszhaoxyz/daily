@@ -7,6 +7,20 @@ Add a new block at the TOP of the "posts" section below.
 Each post starts with a line: === YYYY-MM-DD | Title
 Everything until the next "===" line is the post body (markdown + LaTeX).
 -->
+=== 2026-12-12 | Tough year
+
+With 2026 coming to an end, it’s only natural to reflect on the year. On the back of a tough SBD training session, despite only being the first week of the block, this current point I’m at is definitely one of the lowest in my 11 years of powerlifting. It’s not been an easy year, picking up a SI joint sprain in Harbin doing 7s on deadlifts, exacerbated by doing a 10k and HK’s Strongest immediately after, leading to not squatting or deadlifting for nearly the first half of the year. The three meets I did back to back to back didn’t exactly go to plan, despite squats feeling much better than previous preps, hitting some rep PRs going in but getting humbled by some depth calls in Houston with a side of left shoulder pain affecting bench. The last month since Houston have shown that my body isn’t what it used to be, travelling and training now take a toll on my body now, so if I’m to hit my lifetime goals in powerlifting, it’ll be with an extended period of not traveling and jumping timezones. There are plenty of positives though, I’m cardiovascularly fitter than I’ve ever been, and I’ve been bettering my squat form week to week, so there’s plenty to look forward to in 2027!
+
+=== 2026-12-11 | Omakase everything
+
+The omakase-fication of everything is a little odd, what started as a sacred way of eating sushi has now permeated through all cuisines. Today I had pizza omakase, which to be fair, started in Tokyo’s Mandarin Oriental before crossing the East and South China Seas to the MO here. It was nothing to write home about (and definitely not enough food, the usual with omakases) which is odd given the fact that the sister restaurant in Tokyo is impossible to book. I’ll attribute it to the omakase premium; by calling an experience an omakase you get to elevate the price and get a side of hype alongside it!
+
+=== 2026-12-10 | LDL
+
+Every year around this time I get my annual health check results and spend time going down the LDL cholesterol rabbit hole, and this year is no different. From my understanding, my LDL cholesterol “the bad one” is relatively high, and is higher than last year, even though I ate less red meat, had natto daily, and generally ate mostly whole foods all year. A lot of the suggestions the dietician gave me seem like things I’ve done already, like eat a lot of fruit, antioxidants, vegetables etc… 
+
+At least my HDL cholesterol “the good one” is high and triglycerides low. From my annual research, there are different sized LDL cholesterol particles, so I need to check the quantity of them to give me the idea of size (larger better?), as well as the hereditary amount of LDL I have, this is done by the ApoB and Lp(a) tests. Dropped the ball last year on these, ball is back in my court. Time to lock in.
+
 === 2026-12-09 | WFH
 
 Work from home is a relatively new policy to me, I’ve never had a role where it was possible. Quarry Bay is absolutely dead on a Friday, so given that it is mainly an office hub, it seems that most people are working from home on Fridays. Call me old school but I just think much more work gets done in an office, where you can easily talk to colleagues and others, PLUS your setup is optimised, so it seems odd to me that people would choose to regularly work from home, unless it was to do with family or health. I assume it’s one of the last by-products of the woke post-Covid era where the world swung hard the other way… any guesses how long the remnants of this policy sticks around? 
