@@ -7,6 +7,14 @@ Add a new block at the TOP of the "posts" section below.
 Each post starts with a line: === YYYY-MM-DD | Title
 Everything until the next "===" line is the post body (markdown + LaTeX).
 -->
+=== 2026-12-14 | Weird sleep
+
+As optimisation is a continuum, I’ve been thinking a lot about my sleep recently. I try to sleep at the same time everyday, usually get around 8 hours, but I can feel quite groggy upon waking and don’t always feel super refreshed. I’ve tried moving my bedtime earlier, but it hasn’t meaningfully moved the trendline of my REM or deep sleep upwards. I’m beginning to debate whether to retake the sleep apnea test; I did it during Covid and had mild apnea, but since then I’ve lost weight. Probably going to pull the trigger at some point on a test, or just try and wing it by skipping it and trying out a CPAP.
+
+=== 2026-12-13 | Under the weather
+
+Being in tune with my body means it’s very obvious to me when something isn’t right, these last few days I’ve felt a little off. Not quite fully ill but not fully myself; I’ve been able to train but that’s about it, everything else has been feeling sluggish, the sauna has been hitting different and to top it off my HRV readings have been suspiciously low. It’s also been timed perfectly with the torrential rain that HK has suffered, so to hopefully get better before Christmas I’ll be sleeping extra early. At least it’s a positive that I know when I’m teetering on the brink of getting ill…
+
 === 2026-12-12 | Tough year
 
 With 2026 coming to an end, it’s only natural to reflect on the year. On the back of a tough SBD training session, despite only being the first week of the block, this current point I’m at is definitely one of the lowest in my 11 years of powerlifting. It’s not been an easy year, picking up a SI joint sprain in Harbin doing 7s on deadlifts, exacerbated by doing a 10k and HK’s Strongest immediately after, leading to not squatting or deadlifting for nearly the first half of the year. The three meets I did back to back to back didn’t exactly go to plan, despite squats feeling much better than previous preps, hitting some rep PRs going in but getting humbled by some depth calls in Houston with a side of left shoulder pain affecting bench. The last month since Houston have shown that my body isn’t what it used to be, travelling and training now take a toll on my body now, so if I’m to hit my lifetime goals in powerlifting, it’ll be with an extended period of not traveling and jumping timezones. There are plenty of positives though, I’m cardiovascularly fitter than I’ve ever been, and I’ve been bettering my squat form week to week, so there’s plenty to look forward to in 2027!
