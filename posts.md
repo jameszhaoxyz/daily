@@ -7,6 +7,28 @@ Add a new block at the TOP of the "posts" section below.
 Each post starts with a line: === YYYY-MM-DD | Title
 Everything until the next "===" line is the post body (markdown + LaTeX).
 -->
+=== 2026-12-19 | Procrastination
+
+I’m generally a doer, but there are admittedly a lot of things that are eternally on my mental to do list, some of which have stretched back for more than half a year. If I physically write them down on a list, generally I get through them, albeit begrudgingly occasionally, but I will eventually get them done. I don’t like using the turn of the year as a way of ‘resolutions’, but if I were to have on for 2027, it would be to get rid of all the things on my mental 2026 to do list. The marketing for the gym won’t film itself!
+
+=== 2026-12-18 | Clockwork
+
+Like clockwork, every few weeks, I get a restless night of sleep. Leading up it’ll be perfect knockouts for at least a couple of weeks every night, then one night I just won’t be able to sleep until 3am or later. The routine is the same, there’s nothing on my mind, nothing I can pin it down to, just have to roll with the punches. The funny thing is if I lie still and try and sleep, my Whoop thinks I’m sleeping and I still get a decent sleep score, but I can never ever cheat the EightSleep. The mattress is smart!
+
+=== 2026-12-17 | 2 weeks
+
+Setting back into a routine after going on holiday is one of the great joys in life. Admittedly I had one (underestimate) too many tacos in Mexico, but it’s been 2 solid weeks since I’ve been back, and I’m firmly back in my routine now. My body is feeling better, mind is feeling a little sharper, everything just fits in place. This is actually the usual amount of time it takes for my body to reset after a change, such as holiday or post-comp relaxation. Nothing like getting back into routine, only to go away again. Hopefully it starts snowing in Japan though…
+
+=== 2026-12-16 | Privacy screen
+
+I’ve used a privacy screen on my phone for as long as I can remember, it just felt natural to want other people around you in public to not see your screen. If you were to make me guess, I’d have thought it’d be much more prevalent than it currently is; I notice a lot of private information, conversations, financial information just open on screens around me. With the new (maybe deepfake) AI videos on people using AI to decode passwords through screen reflections in the eyes, I’m going to guess privacy screens are going to be much more important in the future. Or maybe not, if AI can just break into your phone without any physical connection…
+
+=== 2026-12-15 | Covid 2.0
+
+Most people look back at Covid times differently but it was one of the most insane self-progression periods for me. Drastically changed my body composition by cooking everyday, focused on recovery and sleep, stopped going out and resuming normal powerlifting training post injury; now the biggest factor in the yo-yo-ing of my body composition is the intermittent travel which affects my routine despite my best efforts. 
+
+Unfortunately for my personal health, I’m currently in the phase of enjoying travel, but I think I’m nearly over the hump. I’m currently forecasting 2027H2 to be the changing of the guard, let’s see. I’m sure it’s not getting easier to lock in as time passes…
+
 === 2026-12-14 | Weird sleep
 
 As optimisation is a continuum, I’ve been thinking a lot about my sleep recently. I try to sleep at the same time everyday, usually get around 8 hours, but I can feel quite groggy upon waking and don’t always feel super refreshed. I’ve tried moving my bedtime earlier, but it hasn’t meaningfully moved the trendline of my REM or deep sleep upwards. I’m beginning to debate whether to retake the sleep apnea test; I did it during Covid and had mild apnea, but since then I’ve lost weight. Probably going to pull the trigger at some point on a test, or just try and wing it by skipping it and trying out a CPAP.
