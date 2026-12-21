@@ -7,6 +7,14 @@ Add a new block at the TOP of the "posts" section below.
 Each post starts with a line: === YYYY-MM-DD | Title
 Everything until the next "===" line is the post body (markdown + LaTeX).
 -->
+=== 2026-12-21 | Santa rally
+
+Given the BoE held rates against expectations (let’s ignore the Fed/ECB/BoJ), hedge funds are record short tech, USD positioning is fairly long and sentiment has turned decently bearish, think we might get a little Christmas present from the markets into 2027. Some good news on the semis and AI front too, we have Nvidia providing liquidity for neoclouds to build more data centres, we have Wolfspeed signing a mega deal with Micron alongside a massive Micron earnings beat, Anthropic rallying and OpenAI coming to market likely in H1 2027; might have a better start to the year than people currently expect. You won’t catch me short, that’s for sure!
+
+=== 2026-12-20 | Consumption economy
+
+For a country of savers, China definitely consumes a lot. I’ve learnt to find the closest mega mall when I travel to a new city in order to find the hottest new restaurant or snack shop. The downside of this is that there is a high turnover of retail and F&B stores; if you aren’t doing the right thing you just won’t survive… on the flip side, if you are able to conquer the domestic market, international success comes a lot easier, especially with the amount of Chinese people scattered around the world and the growing acceptance of “Made in China”. It never ceases to amaze me when there are a plethora of new concepts opening stores every time I go to the same Shenzhen malls; even lasting a few months is no mean feat in China.
+
 === 2026-12-19 | Procrastination
 
 I’m generally a doer, but there are admittedly a lot of things that are eternally on my mental to do list, some of which have stretched back for more than half a year. If I physically write them down on a list, generally I get through them, albeit begrudgingly occasionally, but I will eventually get them done. I don’t like using the turn of the year as a way of ‘resolutions’, but if I were to have on for 2027, it would be to get rid of all the things on my mental 2026 to do list. The marketing for the gym won’t film itself!
