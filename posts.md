@@ -7,6 +7,18 @@ Add a new block at the TOP of the "posts" section below.
 Each post starts with a line: === YYYY-MM-DD | Title
 Everything until the next "===" line is the post body (markdown + LaTeX).
 -->
+=== 2026-12-23 | Packing
+
+I try to always pack in just a carry on, especially as I hate waiting for my check in suitcase on the other side. This has previously led me to travel for multiple weeks across different climates with much creative planning. We even went skiing for a week in just a carry on each last year. However, I have found that when I decide beforehand that I’ll be checking in a suitcase, I tend to fill it up completely. 
+
+Maybe that’s a metaphor for life… anything is possible, and requires effort to get it done, but once you let go and the standards slip, you’ll find it hard to get back to a previous standard. 
+
+=== 2026-12-22 | Festivities
+
+Hong Kong is surprisingly chilly, much colder than I remember winter getting. Maybe the effect of global warming is more extreme weather, although it wouldn’t make sense for a phenomenon called warming to cause colder weather. It seems that it is an El Niño year, so it actually should be warmer this winter. Recency bias I guess…
+
+As people start wrapping up for the year and getting ready for the holidays, it’s the best time to lock in and start preparing for 2027. One target for me is to figure out how to do more work in zone 4 without affecting my powerlifting training; unfortunately sandbagging these intervals means I’m not getting there currently!
+
 === 2026-12-21 | Santa rally
 
 Given the BoE held rates against expectations (let’s ignore the Fed/ECB/BoJ), hedge funds are record short tech, USD positioning is fairly long and sentiment has turned decently bearish, think we might get a little Christmas present from the markets into 2027. Some good news on the semis and AI front too, we have Nvidia providing liquidity for neoclouds to build more data centres, we have Wolfspeed signing a mega deal with Micron alongside a massive Micron earnings beat, Anthropic rallying and OpenAI coming to market likely in H1 2027; might have a better start to the year than people currently expect. You won’t catch me short, that’s for sure!
